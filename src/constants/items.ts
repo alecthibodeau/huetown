@@ -20,6 +20,20 @@ const postcardItemInfo: string[] = [
 ];
 
 const items: Items = {
+  lunarCalendar2027: {
+    id: '3TXYGPXRPTL6Q',
+    category: text.lunarCalendar,
+    title: 'Hecate\'s Reverie',
+    subtitle: text.byAlecThibodeau,
+    featureImage: images.lunarCalendars.lunarCalendar2027Feature,
+    info: lunarCalendarItemInfo,
+    price: prices.lunarCalendarPrice,
+    printEdition: 250,
+    lunarCalendarYear: 2027,
+    lunarCalendarPaper: text.lunarCalendarPaper2027,
+    lunarCalendarLocation: text.lunarCalendarLocationProvidence,
+    detailImages: images.itemsDetailImages.lunarCalendar2027DetailImages
+  },
   lunarCalendar2026: {
     id: 'KAVPFEHER97QG',
     category: text.lunarCalendar,
@@ -32,7 +46,7 @@ const items: Items = {
     lunarCalendarYear: 2026,
     lunarCalendarPaper: text.lunarCalendarPaper2026,
     lunarCalendarLocation: text.lunarCalendarLocationProvidence,
-    detailImages: images.itemsDetailImages.lunarCalendar2026DetailImages,
+    detailImages: images.itemsDetailImages.lunarCalendar2026DetailImages
   },
   lunarCalendar2025: {
     id: 'LLUBY69U94MPW',

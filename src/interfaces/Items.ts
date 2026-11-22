@@ -2,6 +2,7 @@
 import ItemProps from './ItemProps';
 
 interface Items {
+  lunarCalendar2027: ItemProps;
   lunarCalendar2026: ItemProps;
   lunarCalendar2025: ItemProps;
   lunarCalendar2024: ItemProps;

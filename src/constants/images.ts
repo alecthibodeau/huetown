@@ -13,6 +13,14 @@ import keyThirdQuarterMoon from '../assets/images/items/lunar-phase-third-quarte
 
 import colossalLogo from '../assets/images/items/colossal-logo-small.jpg';
 
+import lunarCalendar2027Feature from '../assets/images/items/thibodeau-lunar-calendar-2027-feature-1000px.jpg';
+import lunarCalendar2027Detail01 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail02 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail03 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail04 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail05 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail06 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+
 import lunarCalendar2026Feature from '../assets/images/items/thibodeau-lunar-calendar-2026-feature-1000px.jpg';
 import lunarCalendar2026Detail01 from '../assets/images/items/thibodeau-lunar-calendar-2026-01-700px.jpg';
 import lunarCalendar2026Detail02 from '../assets/images/items/thibodeau-lunar-calendar-2026-02-700px.jpg';
@@ -162,6 +170,7 @@ const lunarPhases: { [key: string]: string } = {
 
 const lunarCalendars: { [key: string]: string } = {
   colossalLogo,
+  lunarCalendar2027Feature,
   lunarCalendar2026Feature,
   lunarCalendar2025Feature,
   lunarCalendar2024Feature,
@@ -198,6 +207,15 @@ const postcards: { [key: string]: string } = {
   postcardHippopotamusFeature,
   postcardRhodeIslandWhaleFeature
 };
+
+const lunarCalendar2027DetailImages: string[] = [
+  lunarCalendar2027Detail01,
+  lunarCalendar2027Detail02,
+  lunarCalendar2027Detail03,
+  lunarCalendar2027Detail04,
+  lunarCalendar2027Detail05,
+  lunarCalendar2027Detail06
+];
 
 const lunarCalendar2026DetailImages: string[] = [
   lunarCalendar2026Detail01,
@@ -321,6 +339,7 @@ const printStentorianDetailImages: string[] = [
 ];
 
 const itemsDetailImages: { [key: string]: string[] } = {
+  lunarCalendar2027DetailImages,
   lunarCalendar2026DetailImages,
   lunarCalendar2025DetailImages,
   lunarCalendar2024DetailImages,
