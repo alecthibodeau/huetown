@@ -27,7 +27,7 @@ main {
 }
 
 .text-link {
-  color: $dark-kelly-green;
+  color: $dark-pink-red;
   font-weight: 600;
 
   &.no-underline {
@@ -37,7 +37,7 @@ main {
   &:link,
   &:visited,
   &:active {
-    color: $dark-kelly-green;
+    color: $dark-pink-red;
   }
 
   &.shop-link {
