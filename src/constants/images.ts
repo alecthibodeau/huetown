@@ -13,13 +13,13 @@ import keyThirdQuarterMoon from '../assets/images/items/lunar-phase-third-quarte
 
 import colossalLogo from '../assets/images/items/colossal-logo-small.jpg';
 
-import lunarCalendar2027Feature from '../assets/images/items/thibodeau-lunar-calendar-2027-feature-1000px.jpg';
+import lunarCalendar2027Feature from '../assets/images/items/thibodeau-lunar-calendar-2027-feature-700px.jpg';
 import lunarCalendar2027Detail01 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
-import lunarCalendar2027Detail02 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
-import lunarCalendar2027Detail03 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
-import lunarCalendar2027Detail04 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
-import lunarCalendar2027Detail05 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
-import lunarCalendar2027Detail06 from '../assets/images/items/thibodeau-lunar-calendar-2027-01-700px.jpg';
+import lunarCalendar2027Detail02 from '../assets/images/items/thibodeau-lunar-calendar-2027-02-700px.jpg';
+import lunarCalendar2027Detail03 from '../assets/images/items/thibodeau-lunar-calendar-2027-03-700px.jpg';
+import lunarCalendar2027Detail04 from '../assets/images/items/thibodeau-lunar-calendar-2027-04-700px.jpg';
+import lunarCalendar2027Detail05 from '../assets/images/items/thibodeau-lunar-calendar-2027-05-700px.jpg';
+import lunarCalendar2027Detail06 from '../assets/images/items/thibodeau-lunar-calendar-2027-06-700px.jpg';
 
 import lunarCalendar2026Feature from '../assets/images/items/thibodeau-lunar-calendar-2026-feature-1000px.jpg';
 import lunarCalendar2026Detail01 from '../assets/images/items/thibodeau-lunar-calendar-2026-01-700px.jpg';
