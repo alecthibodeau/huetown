@@ -1,3 +1,5 @@
+import { NavLink } from 'react-router-dom';
+
 /* Constants */
 import images from '../constants/images';
 
@@ -15,7 +17,8 @@ function News(): JSX.Element {
         : null
       }
       <div className="news-text-wrapper">
-        Check back here soon for the 2027 lunar calendar!
+        Visit the <NavLink to='/shop' className="text-link-light">shop</NavLink> to
+        order the 2027 lunar calendar!
       </div>
     </div>
   );

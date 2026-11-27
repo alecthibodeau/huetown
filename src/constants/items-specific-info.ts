@@ -1,7 +1,7 @@
 /* Constants */
 import items from './items';
 
-const latestLunarCalendarId: string = items.lunarCalendar2025.id;
+const latestLunarCalendarId: string = items.lunarCalendar2027.id;
 const preorderId: string | undefined = undefined;
 
 const itemsSpecificInfo = {

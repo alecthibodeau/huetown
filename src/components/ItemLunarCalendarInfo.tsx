@@ -6,9 +6,6 @@ import LunarPhase from '../interfaces/ItemLunarPhaseKey';
 import Thumbnail from '../interfaces/Thumbnail';
 import ThumbnailsGroup from '../interfaces/ThumbnailsGroup';
 
-/* Components */
-import News from './News';
-
 /* Constants */
 import formatText from '../helpers/format-text';
 import images from '../constants/images';
@@ -23,8 +20,6 @@ import '../styles/lunar-calendar-info.scss';
 function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
   const { title, lunarCalendarYear, printEdition, lunarCalendarPaper, lunarCalendarLocation } = props;
   const { latestLunarCalendarId } = itemsSpecificInfo;
-  const isNewsInInfo: boolean = false;
-  const isExtraPrintDisplayed: boolean = false;
   const isLatestLunarCalendar: boolean = props.id === latestLunarCalendarId;
   const isThumbnailsGroupDisplayed: boolean = false;
 
@@ -85,6 +80,11 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
   return (
     <>
       <div className="lunar-calendar-description">
+        {isLatestLunarCalendar ?
+          <p className='bold'>
+            NOTE: Shipping for 2027 lunar calendar orders will begin the first week of December 2026.
+          </p>
+        : null}
         <p>
           {renderSpan(title, true)} is a letterpress-printed lunar calendar
           designed and drawn by Alec Thibodeau, chronicling all phases of
@@ -94,8 +94,8 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
           framing an annual cycle of moon shapes. As with each of Alec's previous
           lunar calendars this piece measures 19" x 11.75" (a golden rectangle)
           and is expertly printed by Dan Wood and his team
-          at <a className="text-link" href="https://www.dwriletterpress.net">
-            DWRI&nbsp;Letterpress</a>.
+          at <a className="text-link" href="https://www.dwriletterpress.net"
+          target="_blank" rel="noopener noreferrer">DWRI&nbsp;Letterpress</a>.
         </p>
         <p>
           The {renderSpan(lunarCalendarYear)} lunar calendar comprises new drawings
@@ -120,8 +120,10 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
           props.isSoldOut ?
           <p className="item-sold-out">{text.itemSoldOut}</p> :
           <p>
-            Each calendar ships with an information sheet inside a flat, sturdy
-            box. Before placing your order please review Huetown's <Link className="text-link" to={`/${routes.termsOfUse}`}>Terms of Use</Link>, specifically the ordering and
+            Note: Colors that you see in the images on your screen here may vary slightly
+            from the print's actual colors. Each calendar ships with an information
+            sheet inside a flat, sturdy box. Before placing your order please review
+            Huetown's <Link className="text-link" to={`/${routes.termsOfUse}`}>Terms of Use</Link>, specifically the ordering and
             shipping policy information. <a className="text-link" href="#featureImageNavigation">Order now</a>.
           </p>
         }
@@ -129,35 +131,12 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
           {itemsLunarCalendars.phases.map(renderlunarPhase)}
         </div>
         <ul>
-          {isNewsInInfo ?
-            <li>
-              <News />
-            </li>
-            : null}
           <li>
             <span className="bold">Play</span>: Interact with the current year's
             accompanying <Link className="text-link" to="/moon-space">digital
               lunar calendar</Link>
           </li>
-          {isLatestLunarCalendar && isExtraPrintDisplayed ?
-            <li>
-              <span className="bold">Extra</span>: Each lunar calendar preordered early included
-              a <Link className="text-link" to="/shop/prints/tarsier-trail">Tarsier
-                Trail</Link> letterpress print&hellip;
-            </li>
-            : null}
         </ul>
-        {isLatestLunarCalendar && isExtraPrintDisplayed ?
-          <div className="lunar-calendar-accompanying-item">
-            <Link to="/shop/prints/tarsier-trail">
-              <img
-                className="lunar-calendar-accompanying-item-image"
-                src={images.prints.printTarsierTrailFeature}
-                alt="Tarsier Trail print"
-              />
-            </Link>
-          </div>
-          : null}
       </div>
 
       {isThumbnailsGroupDisplayed ?
@@ -177,7 +156,7 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
             }
           )}
         </div>
-        : null}
+      : null}
     </>
   );
 }
