@@ -8,17 +8,21 @@ import '../styles/news.scss';
 
 function News(): JSX.Element {
   const isWithImage: boolean = false;
+  const navLinkText: string = '/shop/lunar-calendars/hecates-reverie';
 
   return (
     <div className={`news ${isWithImage ? 'with-image' : ''}`}>
       {
         isWithImage
-        ? <img className="news-image" src={images.news.diurnalWatch} alt="Diurnal Watch drawing"/>
+        ? <img className="news-image" src="???" />
         : null
       }
       <div className="news-text-wrapper">
-        Visit the <NavLink to='/shop' className="text-link-light">shop</NavLink> to
-        order the 2027 lunar calendar!
+        <NavLink to={navLinkText}>
+          <div className="news-text-border-animation">
+            Order the 2027 lunar calendar!
+          </div>
+        </NavLink>
       </div>
     </div>
   );

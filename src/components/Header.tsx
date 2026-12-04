@@ -21,11 +21,13 @@ function Header(props: { isHeaderBreakpointXs: boolean, isShopActive: boolean })
     colorWhite,
     colorSixtySevenPercentGray,
     colorEightyPercentGray,
-    colorVibrantPink,
+    colorTwentySevenVibrantPinkPaperDarkForLightBG,
     dimensionSVGShoppingCartIconViewBox,
     dimensionSVGHuetownLogoViewBox
   } = variables;
-  const responsiveShoppingCartColor: string = props.isHeaderBreakpointXs ? colorWhite : colorEightyPercentGray;
+  const responsiveShoppingCartColor: string = props.isHeaderBreakpointXs
+    ? colorWhite
+    : colorEightyPercentGray;
 
   useEffect(() => {
     const mainElement: HTMLElement | null = document.getElementById('main');
@@ -97,7 +99,10 @@ function Header(props: { isHeaderBreakpointXs: boolean, isShopActive: boolean })
         >
           <CustomSVG
             name="shopping cart"
-            svgFillColor={isShoppingCartHovered ? colorVibrantPink : responsiveShoppingCartColor}
+            svgFillColor={isShoppingCartHovered
+              ? colorTwentySevenVibrantPinkPaperDarkForLightBG
+              : responsiveShoppingCartColor
+            }
             svgViewBox={dimensionSVGShoppingCartIconViewBox}
             svgPaths={<ShoppingCartIcon />}
           />

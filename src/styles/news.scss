@@ -20,19 +20,24 @@
 }
 
 .news-text-wrapper {
+  padding-inline: 1.5rem;
+}
+
+.news-text-border-animation {
   max-width: 25rem;
   padding: 2rem;
   border: $border-width-large solid $huetown-purple;
   border-radius: .5rem;
   outline: $border-width-large solid $huetown-blue;
-  margin: 0 2rem 3rem;
   font-weight: 700;
   background-color: $color-dark-background;
-  color: #ffadbe;
+  color: $twenty-seven-vibrant-pink-paper;
   animation: pulse 2s infinite;
 
   &:hover {
     animation: none;
+    text-decoration: underline;
+    color: $rainbow-yellow;
   }
 }
 

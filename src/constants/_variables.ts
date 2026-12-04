@@ -13,7 +13,7 @@ const colorEightyPercentGray: string = '#333';
 /* Colors Hued */
 const colorOrangeMuted: string = '#ff9600';
 const colorRainbowYellow: string = '#fbde84';
-const colorVibrantPink: string = '#e9838e';
+const colorTwentySevenVibrantPinkPaperDarkForLightBG: string = '#e9838e';
 
 /* Colors Assigned SVG */
 const colorSVGDefaultFill: string = colorBlack;
@@ -24,7 +24,7 @@ const variables = {
   colorEightyPercentGray,
   colorOrangeMuted,
   colorRainbowYellow,
-  colorVibrantPink,
+  colorTwentySevenVibrantPinkPaperDarkForLightBG,
   colorSVGDefaultFill,
   dimensionSVGShoppingCartIconViewBox,
   dimensionSVGHuetownLogoViewBox,
