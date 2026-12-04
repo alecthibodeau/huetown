@@ -221,9 +221,7 @@ const lunarCalendar2026DetailImages: string[] = [
   lunarCalendar2026Detail01,
   lunarCalendar2026Detail02,
   lunarCalendar2026Detail03,
-  lunarCalendar2026Detail04,
-  lunarCalendar2026Detail05,
-  lunarCalendar2026Detail06
+  lunarCalendar2026Detail04
 ];
 
 const lunarCalendar2025DetailImages: string[] = [
@@ -232,20 +230,14 @@ const lunarCalendar2025DetailImages: string[] = [
   lunarCalendar2025Detail03,
   lunarCalendar2025Detail04,
   lunarCalendar2025Detail05,
-  lunarCalendar2025Detail06,
-  lunarCalendar2025Detail07,
-  lunarCalendar2025Detail08,
-  lunarCalendar2025Detail09,
-  lunarCalendar2025Detail10
+  lunarCalendar2025Detail06
 ];
 
 const lunarCalendar2024DetailImages: string[] = [
   lunarCalendar2024Detail01,
   lunarCalendar2024Detail02,
   lunarCalendar2024Detail03,
-  lunarCalendar2024Detail04,
-  lunarCalendar2024Detail05,
-  lunarCalendar2024Detail06
+  lunarCalendar2024Detail04
 ];
 
 const lunarCalendar2023DetailImages: string[] = [
@@ -254,9 +246,7 @@ const lunarCalendar2023DetailImages: string[] = [
   lunarCalendar2023Detail03,
   lunarCalendar2023Detail04,
   lunarCalendar2023Detail05,
-  lunarCalendar2023Detail06,
-  lunarCalendar2023Detail07,
-  lunarCalendar2023Detail08
+  lunarCalendar2023Detail06
 ];
 
 const lunarCalendar2022DetailImages: string[] = [
@@ -265,18 +255,14 @@ const lunarCalendar2022DetailImages: string[] = [
   lunarCalendar2022Detail03,
   lunarCalendar2022Detail04,
   lunarCalendar2022Detail05,
-  lunarCalendar2022Detail06,
-  lunarCalendar2022Detail07,
-  lunarCalendar2022Detail08
+  lunarCalendar2022Detail06
 ];
 
 const lunarCalendar2021DetailImages: string[] = [
   lunarCalendar2021Detail01,
   lunarCalendar2021Detail02,
   lunarCalendar2021Detail03,
-  lunarCalendar2021Detail04,
-  lunarCalendar2021Detail05,
-  lunarCalendar2021Detail06
+  lunarCalendar2021Detail04
 ];
 
 const lunarCalendar2020DetailImages: string[] = [
@@ -285,9 +271,7 @@ const lunarCalendar2020DetailImages: string[] = [
   lunarCalendar2020Detail03,
   lunarCalendar2020Detail04,
   lunarCalendar2020Detail05,
-  lunarCalendar2020Detail06,
-  lunarCalendar2020Detail07,
-  lunarCalendar2020Detail08
+  lunarCalendar2020Detail06
 ];
 
 const lunarCalendar2019DetailImages: string[] = [
@@ -296,9 +280,7 @@ const lunarCalendar2019DetailImages: string[] = [
   lunarCalendar2019Detail03,
   lunarCalendar2019Detail04,
   lunarCalendar2019Detail05,
-  lunarCalendar2019Detail06,
-  lunarCalendar2019Detail07,
-  lunarCalendar2019Detail08
+  lunarCalendar2019Detail06
 ];
 
 const lunarCalendar2018DetailImages: string[] = [
@@ -307,18 +289,14 @@ const lunarCalendar2018DetailImages: string[] = [
   lunarCalendar2018Detail03,
   lunarCalendar2018Detail04,
   lunarCalendar2018Detail05,
-  lunarCalendar2018Detail06,
-  lunarCalendar2018Detail07,
-  lunarCalendar2018Detail08
+  lunarCalendar2018Detail06
 ];
 
 const lunarCalendar2017DetailImages: string[] = [
   lunarCalendar2017Detail01,
   lunarCalendar2017Detail02,
   lunarCalendar2017Detail03,
-  lunarCalendar2017Detail04,
-  lunarCalendar2017Detail05,
-  lunarCalendar2017Detail06
+  lunarCalendar2017Detail04
 ];
 
 const printAbundanceDetailImages: string[] = [
