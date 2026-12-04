@@ -8,7 +8,6 @@ import ThumbnailsGroup from '../interfaces/ThumbnailsGroup';
 
 /* Constants */
 import formatText from '../helpers/format-text';
-import images from '../constants/images';
 import itemsLunarCalendars from '../constants/items-lunar-calendars';
 import itemsSpecificInfo from '../constants/items-specific-info';
 import routes from '../constants/routes';
@@ -20,6 +19,7 @@ import '../styles/lunar-calendar-info.scss';
 function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
   const { title, lunarCalendarYear, printEdition, lunarCalendarPaper, lunarCalendarLocation } = props;
   const { latestLunarCalendarId } = itemsSpecificInfo;
+  const isLeadingAnnouncement: boolean = false;
   const isLatestLunarCalendar: boolean = props.id === latestLunarCalendarId;
   const isThumbnailsGroupDisplayed: boolean = false;
 
@@ -80,10 +80,8 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
   return (
     <>
       <div className="lunar-calendar-description">
-        {isLatestLunarCalendar ?
-          <p className='bold'>
-            NOTE: Shipping for 2027 lunar calendar orders will begin the first week of December 2026.
-          </p>
+        {isLeadingAnnouncement && isLatestLunarCalendar ?
+          <p className='bold'>announcement text</p>
         : null}
         <p>
           {renderSpan(title, true)} is a letterpress-printed lunar calendar
