@@ -83,21 +83,27 @@ function Item(props: ItemProps): JSX.Element {
     )
   }
 
-  function renderDetailImagePair(image: string, index: number, detailImages: string[]): JSX.Element | null {
+  function renderDetailImageRow(image: string, index: number, detailImages: string[]): JSX.Element | null {
     return (
-      index % 2 === 0 ? <div key={`detail-image-pair-${index + 1}`} className="detail-image-pair">
+      index % 2 === 0 ?
+      <div key={`detail-image-row-${index + 1}`} className="detail-image-row">
         <img
           className={detailImageClassName}
           src={image}
           alt={`${detailImageAltTextPrefix} #${index + 1}`}
         />
-        <img
-          id={index === detailImages.length - 2 ? 'itemDetails' : undefined}
-          className={detailImageClassName}
-          src={detailImages[index + 1]}
-          alt={`${detailImageAltTextPrefix} #${index + 2}`}
-        />
-      </div> : null
+        {
+          index !== detailImages.length - 1 ?
+          <img
+            id={index === detailImages.length - 2 ? 'itemDetails' : undefined}
+            className={detailImageClassName}
+            src={detailImages[index + 1]}
+            alt={`${detailImageAltTextPrefix} #${index + 2}`}
+          /> :
+          null
+        }
+      </div> :
+      null
     )
   }
 
@@ -200,7 +206,7 @@ function Item(props: ItemProps): JSX.Element {
       </div>
       {props.detailImages || isLunarCalendar ?
         <div className="detail-information">
-          {props.detailImages ? props.detailImages.map(renderDetailImagePair) : null}
+          {props.detailImages ? props.detailImages.map(renderDetailImageRow) : null}
           {isLunarCalendar ?
             <ItemLunarCalendarInfo
               id={props.id}

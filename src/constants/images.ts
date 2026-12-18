@@ -20,6 +20,7 @@ import lunarCalendar2027Detail03 from '../assets/images/items/thibodeau-lunar-ca
 import lunarCalendar2027Detail04 from '../assets/images/items/thibodeau-lunar-calendar-2027-04-700px.jpg';
 import lunarCalendar2027Detail05 from '../assets/images/items/thibodeau-lunar-calendar-2027-05-700px.jpg';
 import lunarCalendar2027Detail06 from '../assets/images/items/thibodeau-lunar-calendar-2027-06-700px.jpg';
+import lunarCalendar2027Detail07 from '../assets/images/items/thibodeau-lunar-calendar-2027-07-700px.jpg';
 
 import lunarCalendar2026Feature from '../assets/images/items/thibodeau-lunar-calendar-2026-feature-1000px.jpg';
 import lunarCalendar2026Detail01 from '../assets/images/items/thibodeau-lunar-calendar-2026-01-700px.jpg';
@@ -214,7 +215,8 @@ const lunarCalendar2027DetailImages: string[] = [
   lunarCalendar2027Detail03,
   lunarCalendar2027Detail04,
   lunarCalendar2027Detail05,
-  lunarCalendar2027Detail06
+  lunarCalendar2027Detail06,
+  lunarCalendar2027Detail07
 ];
 
 const lunarCalendar2026DetailImages: string[] = [
