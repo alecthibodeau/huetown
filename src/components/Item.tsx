@@ -80,26 +80,36 @@ function Item(props: ItemProps): JSX.Element {
           </span>
         : listItem}
       </li>
-    )
+    );
+  }
+
+  function renderDetailImage(src: string, numberForAlt: number): JSX.Element {
+    return (
+      <img
+        className={detailImageClassName}
+        src={src}
+        alt={`${detailImageAltTextPrefix} #${numberForAlt}`}
+      />
+    );
   }
 
   function renderDetailImageRow(image: string, index: number, detailImages: string[]): JSX.Element | null {
+    const numberForAlt: number = index + 1;
+    const imagesLength: number = detailImages.length;
+    const isLastRowOfEvenLengthList: boolean = index === imagesLength - 1;
+    const isLastRowOfOddLengthList: boolean = index === imagesLength - 2;
+    const isLastRow: boolean = isLastRowOfEvenLengthList || isLastRowOfOddLengthList;
     return (
       index % 2 === 0 ?
-      <div key={`detail-image-row-${index + 1}`} className="detail-image-row">
-        <img
-          className={detailImageClassName}
-          src={image}
-          alt={`${detailImageAltTextPrefix} #${index + 1}`}
-        />
+      <div
+        id={isLastRow ? 'itemDetails' : undefined}
+        key={`detail-image-row-${numberForAlt}`}
+        className="detail-image-row"
+      >
+        {renderDetailImage(image, numberForAlt)}
         {
-          index !== detailImages.length - 1 ?
-          <img
-            id={index === detailImages.length - 2 ? 'itemDetails' : undefined}
-            className={detailImageClassName}
-            src={detailImages[index + 1]}
-            alt={`${detailImageAltTextPrefix} #${index + 2}`}
-          /> :
+          index !== imagesLength - 1 ?
+          renderDetailImage(detailImages[index + 1], numberForAlt + 1) :
           null
         }
       </div> :

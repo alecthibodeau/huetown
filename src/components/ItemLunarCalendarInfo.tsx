@@ -80,9 +80,11 @@ function ItemLunarCalendarInfo(props: ItemProps): JSX.Element {
   return (
     <>
       <div className="lunar-calendar-description">
-        {isLeadingAnnouncement && isLatestLunarCalendar ?
-          <p className='bold'>announcement text</p>
-        : null}
+        {
+          isLeadingAnnouncement && isLatestLunarCalendar ?
+          <p className='bold'>announcement text</p> :
+          null
+        }
         <p>
           {renderSpan(title, true)} is a letterpress-printed lunar calendar
           designed and drawn by Alec Thibodeau, chronicling all phases of

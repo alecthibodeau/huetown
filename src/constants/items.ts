@@ -9,8 +9,8 @@ import text from './text';
 const lunarCalendarItemInfo: string[] = [
   text.dimensionsLunarCalendar,
   text.letterpressPrint,
-  text.numberedAndSigned,
-  `${text.shipsFlat} in a sturdy box`
+  `${text.shipsFlat} in a sturdy box`,
+  text.numberedAndSigned
 ];
 
 const postcardItemInfo: string[] = [
