@@ -31,7 +31,9 @@ import formatText from './helpers/format-text';
 function App(): JSX.Element {
   const [isBreakpointXs, setIsBreakpointXs] = useState<boolean>(true);
   const [viewportWidth, setViewportWidth] = useState<number>(window.innerWidth);
-  const isShopActive: boolean = new Date() < new Date('2026-12-31');
+  const month: string = '06';
+  const day: string = '30';
+  const isShopActive: boolean = new Date() < new Date(`2027-${month}-${day}`);
 
   useEffect(() => {
     const breakpointSm: number = 576;
@@ -82,21 +84,21 @@ function App(): JSX.Element {
             <>
               <Route path={`/${routes.about}`} element={<About />} />
               <Route path={`/${routes.shop}`} element={<Shop />} />
+              <Route path={`/${routes.news}`} element={<News />} />
+              <Route path={`/${routes.privacyPolicy}`} element={<PrivacyPolicy />} />
+              <Route path={`/${routes.termsOfUse}`} element={<TermsOfUse />} />
+              <Route path={`/${routes.veganly}`} element={<Veganly />} />
+              <Route path={`/${routes.moonSpace}`} element={<MoonSpan />} />
+              <Route path={`/${routes.moonSpan}`} element={<RedirectToMoonSpace />} />
               {itemsCollection.map(renderItemRoute)}
             </>
           : null}
           <Route path="/" element={<Home isShopActive={isShopActive} />} />
           <Route path={`/${routes.contact}`} element={<Contact />} />
-          <Route path={`/${routes.moonSpace}`} element={<MoonSpan />} />
-          <Route path={`/${routes.moonSpan}`} element={<RedirectToMoonSpace />} />
-          <Route path={`/${routes.news}`} element={<News />} />
-          <Route path={`/${routes.veganly}`} element={<Veganly />} />
-          <Route path={`/${routes.privacyPolicy}`} element={<PrivacyPolicy />} />
-          <Route path={`/${routes.termsOfUse}`} element={<TermsOfUse />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
-      <Footer isFooterBreakpointXS={isBreakpointXs} />
+      {isShopActive ? <Footer isFooterBreakpointXS={isBreakpointXs} /> : null}
     </BrowserRouter>
   );
 }

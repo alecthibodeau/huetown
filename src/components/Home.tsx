@@ -25,27 +25,40 @@ function Home(props: { isShopActive: boolean }): JSX.Element {
     if (isRedirectToMoonSpace) navigate(`/${routes.moonSpace}`);
   }, [navigate]);
 
+  function renderHomeWithActiveShop(): JSX.Element {
+    return (
+      <>
+        {
+          isFeatured ?
+          <Item
+            id={featured.id}
+            category={featured.category}
+            title={featured.title}
+            subtitle={featured.subtitle}
+            featureImage={featured.featureImage}
+            info={featured.info}
+            price={featured.price}
+            printEdition={featured.printEdition}
+            detailImages={featured.detailImages}
+            description={featured.description}
+            lunarCalendarYear={featured.lunarCalendarYear}
+            lunarCalendarPaper={featured.lunarCalendarPaper}
+            lunarCalendarLocation={featured.lunarCalendarLocation}
+          /> :
+          isNewsInHome ? <News /> : <MoonSpan />
+        }
+      </>
+    );
+  }
+
+  function renderHomeWithInactiveShop(): JSX.Element {
+    return (
+      <div>Huetown is on a break.</div>
+    );
+  }
+
   return (
-    <>
-      {isFeatured && props.isShopActive ?
-        <Item
-          id={featured.id}
-          category={featured.category}
-          title={featured.title}
-          subtitle={featured.subtitle}
-          featureImage={featured.featureImage}
-          info={featured.info}
-          price={featured.price}
-          printEdition={featured.printEdition}
-          detailImages={featured.detailImages}
-          description={featured.description}
-          lunarCalendarYear={featured.lunarCalendarYear}
-          lunarCalendarPaper={featured.lunarCalendarPaper}
-          lunarCalendarLocation={featured.lunarCalendarLocation}
-        /> :
-        isNewsInHome ? <News /> : <MoonSpan />
-      }
-    </>
+    props.isShopActive ? renderHomeWithActiveShop() : renderHomeWithInactiveShop()
   );
 }
 
