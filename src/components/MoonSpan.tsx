@@ -178,7 +178,7 @@ function MoonSpan(): JSX.Element {
     <div className="moon-span">
 
       <div className="moon-span-scene">
-        <MoonSpanSkyLines />
+        <MoonSpanSkyLines year={years[selectedYear]} />
         <MoonSpanPhaseWrapper selectedPhaseDate={selectedPhaseDate} selectedCalendar={selectedCalendar} />
         <MoonSpanClouds calendar={selectedCalendar} isVisible={isCloudsAnimationVisible} />
         <div className="critters-wrapper">
@@ -231,13 +231,13 @@ function MoonSpan(): JSX.Element {
                 onClick={onClickStars}>
                 Stars
               </button>
-              <button
+              {/* <button
                 title={text.selectCrittersAnimation}
                 aria-label={text.selectCrittersAnimation}
                 className={`${years[selectedYear]} ${text.lunarFeatureButton}${isCrittersAnimationVisible ? ` ${text.selectedActive}` : ''}`}
                 onClick={onClickCritters}>
                 Critters
-              </button>
+              </button> */}
             </div>
           </div>
         </div>

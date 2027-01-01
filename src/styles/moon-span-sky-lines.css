@@ -1,5 +1,12 @@
 .moon-span-sky-lines {
-  background-color: var(--color-twenty-six-sunset-paper);
+
+  &.twenty-six {
+    background-color: var(--color-twenty-six-sunset-paper);
+  }
+
+  &.twenty-seven {
+    background-color: var(--color-twenty-seven-vibrant-pink-paper);
+  }
 }
 
 .moon-span-sky-line {
@@ -10,7 +17,14 @@
 .moon-span-sky-segment {
   width: 2px;
   height: 2px;
-  background-color: var(--color-twenty-six-brown-ink);
+
+  &.twenty-six {
+    background-color: var(--color-twenty-six-brown-ink);
+  }
+
+  &.twenty-seven {
+    background-color: var(--color-twenty-seven-dark-pink-ink);
+  }
 
   &.sky-star {
     opacity: 0;

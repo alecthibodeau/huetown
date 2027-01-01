@@ -24,7 +24,8 @@ const leapYearLength: number = 366;
 const years: { [key: number]: string } = {
   2024: 'twenty-four',
   2025: 'twenty-five',
-  2026: 'twenty-six'
+  2026: 'twenty-six',
+  2027: 'twenty-seven'
 };
 
 const numberMax: number = 3;

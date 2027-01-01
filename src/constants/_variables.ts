@@ -11,9 +11,12 @@ const colorSixtySevenPercentGray: string = '#555';
 const colorEightyPercentGray: string = '#333';
 
 /* Colors Hued */
-const colorOrangeMuted: string = '#ff9600';
 const colorRainbowYellow: string = '#fbde84';
-const colorTwentySevenVibrantPinkPaperDarkForLightBG: string = '#e9838e';
+const colorTwentyThreeBluePaper: string = '#008eb2';
+const colorTwentyFourPlumPaper: string = '#a3469c';
+const colorTwentyFiveKellyGreenPaper: string = '#178d6a';
+const colorTwentySixSunsetPaper: string = '#f29329';
+const colorTwentySevenVibrantPinkPaper: string = '#ff93ae';
 
 /* Colors Assigned SVG */
 const colorSVGDefaultFill: string = colorBlack;
@@ -22,10 +25,13 @@ const variables = {
   colorWhite,
   colorSixtySevenPercentGray,
   colorEightyPercentGray,
-  colorOrangeMuted,
   colorRainbowYellow,
-  colorTwentySevenVibrantPinkPaperDarkForLightBG,
   colorSVGDefaultFill,
+  colorTwentyThreeBluePaper,
+  colorTwentyFourPlumPaper,
+  colorTwentyFiveKellyGreenPaper,
+  colorTwentySixSunsetPaper,
+  colorTwentySevenVibrantPinkPaper,
   dimensionSVGShoppingCartIconViewBox,
   dimensionSVGHuetownLogoViewBox,
   dimensionSVGInstagramLogoViewBox,

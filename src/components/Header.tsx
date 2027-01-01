@@ -21,7 +21,7 @@ function Header(props: { isHeaderBreakpointXs: boolean, isShopActive: boolean })
     colorWhite,
     colorSixtySevenPercentGray,
     colorEightyPercentGray,
-    colorTwentySevenVibrantPinkPaperDarkForLightBG,
+    colorTwentySevenVibrantPinkPaper,
     dimensionSVGShoppingCartIconViewBox,
     dimensionSVGHuetownLogoViewBox
   } = variables;
@@ -100,7 +100,7 @@ function Header(props: { isHeaderBreakpointXs: boolean, isShopActive: boolean })
           <CustomSVG
             name="shopping cart"
             svgFillColor={isShoppingCartHovered
-              ? colorTwentySevenVibrantPinkPaperDarkForLightBG
+              ? colorTwentySevenVibrantPinkPaper
               : responsiveShoppingCartColor
             }
             svgViewBox={dimensionSVGShoppingCartIconViewBox}
