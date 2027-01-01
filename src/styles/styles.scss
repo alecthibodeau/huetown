@@ -17,6 +17,14 @@ body {
   line-height: 1.5rem;
 }
 
+body:has(:popover-open) {
+  pointer-events: none;
+}
+
+[popover]:popover-open {
+  pointer-events: auto;
+}
+
 main {
   display: flex;
   justify-content: center;

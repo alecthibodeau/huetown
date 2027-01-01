@@ -233,6 +233,12 @@ function MoonSpan(): JSX.Element {
                 onClick={onClickStars}>
                 Stars
               </button>
+              <button
+                className={text.lunarFeatureButton}
+                onClick={onClickAnimateCurrentYearPhases}
+              >
+                All {selectedYear}
+              </button>
               {/* <button
                 title={text.selectCrittersAnimation}
                 aria-label={text.selectCrittersAnimation}
@@ -254,39 +260,32 @@ function MoonSpan(): JSX.Element {
         <div className="dates-popover-header">
           <button
             name="close"
-            className="dates-popover-close"
+            className="dates-popover-close-button"
             onClick={closePopover}>
             <svg
               viewBox="30 0 96 96"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <polygon fill={text.colorSeventyPercentGray} points={svgPaths.closingX}/>
+              <polygon fill="currentColor" points={svgPaths.closingX}/>
             </svg>
           </button>
         </div>
         <div className="dates-popover-body">
-          <div className="dates-popover-title">{selectedYear} Dates</div>
-          <div className="date-picker-wrapper">
-            <label htmlFor="moon-phase-date-picker" className="date-picker-label">
-              Choose <button onClick={onClickToday}>today</button> or other date:
-            </label>
-            <input
-              type="date"
-              id="moon-phase-date-picker"
-              min={`${selectedYear}-01-01`}
-              max={`${selectedYear}-12-31`}
-              value={formatDateAsStringForHTMLInput(selectedPhaseDate)}
-              onChange={handleDateInputChange}
-            />
-            <button className={text.lunarFeatureButton} onClick={closePopover}>
-              Okay
-            </button>
-          </div>
-          <div className="animate-moons-wrapper">
-            <button onClick={onClickAnimateCurrentYearPhases}>
-              Play all of {selectedYear}'s moons
-            </button>
-          </div>
+          <label htmlFor="moon-phase-date-picker">
+            Choose {selectedYear} date
+          </label>
+          <input
+            type="date"
+            id="moon-phase-date-picker"
+            className="date-picker-input"
+            min={`${selectedYear}-01-01`}
+            max={`${selectedYear}-12-31`}
+            value={formatDateAsStringForHTMLInput(selectedPhaseDate)}
+            onChange={handleDateInputChange}
+          />
+          <button className={text.lunarFeatureButton} onClick={closePopover}>
+            Okay
+          </button>
         </div>
       </div>
 

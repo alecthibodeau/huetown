@@ -12,9 +12,13 @@
   --color-twenty-seven-dark-pink-ink: #5b111a;
   --color-medium-blue-green: #78d2c8;
 
+  /* Colors Alpha */
+  --color-seventy-five-percent-opaque-black: rgba(0, 0, 0, 0.75);
+
   /* Colors Assigned */
   --color-dark-background: var(--color-eighty-percent-gray);
   --color-application-font: var(--color-dark-background);
+  --color-popover-backdrop-darken: var(--color-seventy-five-percent-opaque-black);
 
   /* Dimensions */
   --dimension-moon-space: 300px;
