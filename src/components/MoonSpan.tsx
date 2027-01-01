@@ -80,13 +80,17 @@ function MoonSpan(): JSX.Element {
     );
   }
 
+  function handleDateChange(date: Date): void {
+    setIsNewYearsDay(isSameDate(date, dateNewYearsDay));
+    setIsNewYearsEve(isSameDate(date, dateNewYearsEve));
+    setSelectedPhaseDate(date);
+  }
+
   function incrementDate(isForwardDirection?: boolean): void {
     const incrementor: number = isForwardDirection ? 1 : -1;
     selectedPhaseDate.setDate(selectedPhaseDate.getDate() + incrementor);
-    setSelectedPhaseDate(selectedPhaseDate);
     setIncrementClicks(incrementClicks + 1);
-    setIsNewYearsDay(isSameDate(selectedPhaseDate, dateNewYearsDay));
-    setIsNewYearsEve(isSameDate(selectedPhaseDate, dateNewYearsEve));
+    handleDateChange(selectedPhaseDate);
   }
 
   function onClickClouds(): void {
@@ -122,9 +126,7 @@ function MoonSpan(): JSX.Element {
   }
 
   function onClickToday(): void {
-    setSelectedPhaseDate(easternTimeZoneDate);
-    setIsNewYearsDay(isSameDate(easternTimeZoneDate, dateNewYearsDay));
-    setIsNewYearsEve(isSameDate(easternTimeZoneDate, dateNewYearsEve));
+    handleDateChange(easternTimeZoneDate);
   }
 
   function closePopover(): void {
@@ -132,14 +134,12 @@ function MoonSpan(): JSX.Element {
     popover?.hidePopover();
   }
 
-  function handleDateChange(event: React.ChangeEvent<HTMLInputElement>): void {
+  function handleDateInputChange(event: React.ChangeEvent<HTMLInputElement>): void {
     const dateAsHTMLString: string = event.target.value;
     if (!dateAsHTMLString) return;
     const [, month, day]: number[] = dateAsHTMLString.split('-').map(Number);
     const dateFormattedAsDate: Date = new Date(selectedYear, month - 1, day);
-    setSelectedPhaseDate(dateFormattedAsDate);
-    setIsNewYearsDay(isSameDate(dateFormattedAsDate, dateNewYearsDay));
-    setIsNewYearsEve(isSameDate(dateFormattedAsDate, dateNewYearsEve));
+    handleDateChange(dateFormattedAsDate);
   };
 
   function formatDateAsStringForHTMLInput(date: Date): string {
@@ -276,7 +276,7 @@ function MoonSpan(): JSX.Element {
               min={`${selectedYear}-01-01`}
               max={`${selectedYear}-12-31`}
               value={formatDateAsStringForHTMLInput(selectedPhaseDate)}
-              onChange={handleDateChange}
+              onChange={handleDateInputChange}
             />
             <button className={text.lunarFeatureButton} onClick={closePopover}>
               Okay
