@@ -138,6 +138,8 @@ function MoonSpan(): JSX.Element {
     const [, month, day]: number[] = dateAsHTMLString.split('-').map(Number);
     const dateFormattedAsDate: Date = new Date(selectedYear, month - 1, day);
     setSelectedPhaseDate(dateFormattedAsDate);
+    setIsNewYearsDay(isSameDate(dateFormattedAsDate, dateNewYearsDay));
+    setIsNewYearsEve(isSameDate(dateFormattedAsDate, dateNewYearsEve));
   };
 
   function formatDateAsStringForHTMLInput(date: Date): string {
@@ -263,7 +265,7 @@ function MoonSpan(): JSX.Element {
           </button>
         </div>
         <div className="dates-popover-body">
-          <div className="dates-popover-title">2026 Dates</div>
+          <div className="dates-popover-title">{selectedYear} Dates</div>
           <div className="date-picker-wrapper">
             <label htmlFor="moon-phase-date-picker" className="date-picker-label">
               Choose <button onClick={onClickToday}>today</button> or other date:
