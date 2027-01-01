@@ -123,6 +123,10 @@
   &.active.twenty-six {
     border-color: var(--color-twenty-six-sunset-paper);
   }
+
+  &.active.twenty-seven {
+    border-color: var(--color-twenty-seven-vibrant-pink-paper);
+  }
 }
 
 .moon-span-print-edition-link {
